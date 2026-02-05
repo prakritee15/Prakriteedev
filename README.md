@@ -26,7 +26,8 @@ Cloud & Support Engineer with 5+ years supporting cloud-based production systems
 - ✅ APRS
 - ✅ TRDNIS
 
- 📌 Resume: (upload PDF in your Portfolio repo) 
+ 📌 Resume: [View my Resume](./Prakritee-Resume.pdf)
+ 
 🔗 LinkedIn: [https://www.linkedin.com/in/XXXXX ](https://www.linkedin.com/in/prakritee-dev-a2138717a/details/certifications/) 
 
 📧 Email: prakriteedev@gmail.com
